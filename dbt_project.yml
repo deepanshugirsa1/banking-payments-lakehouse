@@ -1,0 +1,5 @@
+name: banking_payments_lakehouse
+version: 1.0.0
+profile: banking_lakehouse
+model-paths: ["models"]
+seed-paths: ["seeds"]
